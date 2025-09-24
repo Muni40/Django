@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modifier un article</title>
+</head>
+<body>
+    <h1>Modifier l’article</h1>
+
+    <p>{{ message }}</p>
+
+    <form method="get">
+        <input type="text" name="titre" value="{{ article.titre }}">
+        <textarea name="contenu">{{ article.contenu }}</textarea>
+        <button type="submit">Mettre à jour</button>
+    </form>
+
+    <a href="/"> Retour</a>
+</body>
+</html>

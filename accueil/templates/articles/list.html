@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Liste des articles</title>
+</head>
+<body>
+    <h1>Liste des articles</h1>
+
+    <a href="/article/create/"> Créer un nouvel article</a>
+    <hr> 
+
+    {% for article in articles %}
+        <h2>
+            <a href="/article/{{article.id}}">
+                {{ article.titre }} - {{article.id}}
+            </a>
+        </h2>
+        <p>Créé le {{ article.date_creation }}</p>
+        <hr>
+    {% empty %}
+        <p>Aucun article disponible.</p>
+    {% endfor %}
+</body>
+</html>

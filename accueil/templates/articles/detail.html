@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ article.titre }}</title>
+</head>
+<body>
+    <h1>{{ article.titre }}</h1>
+    <p>{{ article.contenu }}</p>
+    <p><i>Créé le {{ article.date_creation }}</i></p>
+
+    <a href="/">Retour à la liste</a><br>
+    <a href="/article/{{article.id}}/update/">Modifier l'article</a><br>
+    <a href="/article/{{article.id}}/delete/">Supprimer l'article</a>
+
+</body>
+</html>
